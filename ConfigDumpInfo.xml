@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Товары" id="b34cc8e9-4f72-4c60-8a95-fb14dacab7f7" configVersion="cb937fc63cc76a489188ef3eaf26564200000000">
+			<Metadata name="Catalog.Товары.Attribute.Артикул" id="bb19ce44-5016-42da-89d3-6a4af6e2fe88"/>
+		</Metadata>
+		<Metadata name="Configuration.Конфигурация" id="f1643765-2eaa-40e7-bb9b-f53ba794bf7c" configVersion="f950157069bbb44e97ec244531236f4500000000"/>
+		<Metadata name="Language.Русский" id="a237539e-9e32-4184-aff8-d7cfe6c8be66" configVersion="598d92a92e9c884692300ed846fea70800000000"/>
+		<Metadata name="Subsystem.Администратор" id="232e3797-f638-41f4-a089-bcb48f75301c" configVersion="c9e978186e846d45ba02dfb6dbda1cc400000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
