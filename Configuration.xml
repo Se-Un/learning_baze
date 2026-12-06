@@ -247,6 +247,7 @@
 			<Language>Русский</Language>
 			<Subsystem>Администратор</Subsystem>
 			<Catalog>Товары</Catalog>
+			<Catalog>Сотрудники</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
